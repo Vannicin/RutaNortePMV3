@@ -1,0 +1,10 @@
+{
+  "nota": "Datos de demostración simulados por tramo para el PMV 3; no son reportes oficiales ni datos en tiempo real.",
+  "incidentes": {
+    "Piura → Máncora": { "derrumbeNivel": 0, "congestion": 20 },
+    "Máncora → Tumbes": { "derrumbeNivel": 0, "congestion": 25 },
+    "Chiclayo → Trujillo": { "derrumbeNivel": 1, "congestion": 45 },
+    "Trujillo → Cajamarca": { "derrumbeNivel": 1, "congestion": 55 },
+    "Cajamarca → Chachapoyas": { "derrumbeNivel": 2, "congestion": 35 }
+  }
+}
